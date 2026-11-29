@@ -2742,6 +2742,7 @@ freetls.fastly.net	P
 freight.aero	I
 frenchkiss.jp	P
 fresenius	I
+freshasite.com	P
 friuli-v-giulia.it	I
 friuli-ve-giulia.it	I
 friuli-vegiulia.it	I
@@ -7274,6 +7275,8 @@ ruhr	I
 ruhr-uni-bochum.de	P
 rulez.jp	P
 run	I
+runable.site	P
+runable.tech	P
 runcontainers.dev	P
 runs.onstackit.cloud	P
 ruovat.no	I
