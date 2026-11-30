@@ -5,8 +5,8 @@
 // Please pull this list from, and only from https://publicsuffix.org/list/public_suffix_list.dat,
 // rather than any other VCS sites. Pulling from any other URL is not guaranteed to be supported.
 
-// VERSION: 2026-11-28_17-46-47_UTC
-// COMMIT: 5138c39538e3a32be452e7b3cb0fe68d2ce3e40a
+// VERSION: 2026-11-30_18-44-25_UTC
+// COMMIT: 38e0f384d199f2c98b7417f699adfbe1df144e49
 
 // Instructions on pulling and using this list can be found at https://publicsuffix.org/list/.
 
@@ -12516,6 +12516,10 @@ cdn.prod.atlassian-dev.net
 space.fast
 view.fast
 
+// Avatar 8 LLC : https://deed.page
+// Submitted by Avatar 8 LLC <ops@avatar33.com>
+deed.page
+
 // AVM : https://avm.de
 // Submitted by Andreas Weise <a.weise@avm.de>
 myfritz.link
@@ -13024,6 +13028,10 @@ ddnss.org
 // Debian : https://www.debian.org/
 // Submitted by Peter Palfrader / Debian Sysadmin Team <dsa-publicsuffixlist@debian.org>
 debian.net
+
+// DeepDynamic Inc : https://deepdynamic.dev
+// Submitted by Junhyeok Seo / DeepDynamic <mail@deepdynamic.net>
+deepdynamic.space
 
 // Definima : http://www.definima.com/
 // Submitted by Maxence Bitterli <maxence@definima.com>
@@ -16473,6 +16481,10 @@ reservd.disrec.thingdust.io
 cust.prod.thingdust.io
 cust.testing.thingdust.io
 reservd.testing.thingdust.io
+
+// ThreadedStack : https://threadedstack.com
+// Submitted by Lance Tipton <abuse@threadedstack.com>
+threadedstack.dev
 
 // ticket i/O GmbH : https://ticket.io
 // Submitted by Christian Franke <it@ticket.io>

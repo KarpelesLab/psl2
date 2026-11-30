@@ -1849,6 +1849,8 @@ deca.jp	P
 deci.jp	P
 dedibox.fr	P
 dedyn.io	P
+deed.page	P
+deepdynamic.space	P
 def.br	I
 definima.io	P
 definima.net	P
@@ -8602,6 +8604,7 @@ theshop.jp	P
 theworkpc.com	P
 thick.jp	P
 thingdustdata.com	P
+threadedstack.dev	P
 thruhere.net	P
 thuathienhue.vn	I
 tiaa	I
