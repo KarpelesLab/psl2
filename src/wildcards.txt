@@ -191,6 +191,7 @@ lcl.dev	P
 lclstage.dev	P
 linodeobjects.com	P
 localto.net	P
+loop32.app	P
 lutrausercontent.com	P
 magentosite.cloud	P
 me-central-1.airflow.amazonaws.com	P
@@ -267,6 +268,7 @@ stg-builder.code.com	P
 stg.dev	P
 stgstage.dev	P
 stolos.io	P
+strw.app	P
 svc.firenet.ch	P
 sys.qcx.io	P
 teams.replit.dev	P
@@ -315,6 +317,7 @@ webpaas.ovh.net	P
 wf.crm.dev	P
 xenonconnect.de	P
 xmit.co	P
+xver.run	P
 yokohama.jp	I
 zerops.app	P
 zerops.zone	P

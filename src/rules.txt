@@ -27,6 +27,7 @@
 180r.com	P
 1cooldns.com	P
 1kapp.com	P
+1sol.pk	P
 2-d.jp	P
 2.azurestaticapps.net	P
 2.bg	I
@@ -71,6 +72,7 @@ aarborte.no	I
 aarp	I
 ab.ca	I
 abashiri.hokkaido.jp	I
+abasthan.app	P
 abb	I
 abbott	I
 abbvie	I
@@ -410,6 +412,7 @@ apartments	I
 api.br	I
 api.gov.uk	P
 api.lp.dev	P
+api.myxclade.com	P
 apigee.io	P
 app	I
 app-ionos.space	P
@@ -422,8 +425,11 @@ appchizi.com	P
 appengine.flow.ch	P
 apple	I
 applinzi.com	P
+applippli.site	P
 apps-1and1.com	P
 apps-1and1.net	P
+apps.aos.qa.quanticxusercontent.com	P
+apps.aos.quanticxusercontent.com	P
 apps.devs.ai	P
 apps.fbsbx.com	P
 apps.lair.io	P
@@ -473,6 +479,7 @@ art.pl	P
 art.sn	I
 arte	I
 arte.bo	I
+artifen.site	P
 arts.nf	I
 arts.ro	I
 arts.ve	I
@@ -967,6 +974,7 @@ br	I
 br.com	P
 br.it	I
 bradesco	I
+brainerce.app	P
 brand.se	I
 brasilia.me	P
 brave.app	P
@@ -1989,6 +1997,8 @@ dp.ua	I
 dpdns.org	P
 dr.in	I
 dr.tr	I
+draftbit.dev	P
+draftbit.page	P
 drammen.no	I
 drangedal.no	I
 drayddns.com	P
@@ -2026,6 +2036,7 @@ dyn.addr.tools	P
 dyn.cosidns.de	P
 dyn.ddnss.de	P
 dyn.home-webserver.de	P
+dyn.ninja	P
 dyn.now	P
 dynalias.com	P
 dynalias.net	P
@@ -2276,6 +2287,7 @@ elasticbeanstalk.com	P
 elblag.pl	I
 elementor.cloud	P
 elementor.cool	P
+elf.site	P
 eliv-api.kr	P
 eliv-cdn.kr	P
 eliv-dns.kr	P
@@ -2585,6 +2597,7 @@ fermo.it	I
 ferrara.it	I
 ferrari	I
 ferrero	I
+ferrite.run	P
 feste-ip.net	P
 fet.no	I
 fetsund.no	I
@@ -2668,6 +2681,7 @@ flt.cloud.muni.cz	P
 flutterflow.app	P
 fly	I
 fly.dev	P
+flypod.page	P
 fm	I
 fm.br	I
 fm.it	I
@@ -3478,6 +3492,7 @@ hidaka.hokkaido.jp	I
 hidaka.kochi.jp	I
 hidaka.saitama.jp	I
 hidaka.wakayama.jp	I
+hidns.cc	P
 hidns.co	P
 hidns.vip	P
 higashi.fukuoka.jp	I
@@ -4908,6 +4923,7 @@ lidl	I
 lier.no	I
 lierne.no	I
 life	I
+lifedb.host	P
 lifeinsurance	I
 lifestyle	I
 lig.it	I
@@ -5676,6 +5692,7 @@ mytis.ru	P
 mytuleap.com	P
 myvnc.com	P
 mywire.org	P
+myxclade.com	P
 mz	I
 n.bg	I
 n.se	I
@@ -6758,6 +6775,7 @@ pc.it	I
 pc.pl	I
 pccw	I
 pd.it	I
+pdaspace.cz	P
 pdns.page	P
 pe	I
 pe.ca	I
@@ -8301,7 +8319,6 @@ stream	I
 streamlit.app	P
 streamlitapp.com	P
 stripper.jp	P
-strw.app	P
 stryn.no	I
 student.aero	I
 studio	I
@@ -9262,6 +9279,7 @@ virtualserver.io	P
 virtualuser.de	P
 visa	I
 vision	I
+visordeploy.com	P
 vistablog.ir	P
 viterbo.it	I
 viva	I
@@ -10169,6 +10187,7 @@ zhitomir.ua	I
 zhytomyr.ua	I
 zicp.fun	P
 zip	I
+zite.so	P
 zj.cn	I
 zlg.br	I
 zm	I
@@ -10182,3 +10201,4 @@ zt.ua	I
 zuerich	I
 zushi.kanagawa.jp	I
 zw	I
+zzo.kr	P
