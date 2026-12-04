@@ -3470,7 +3470,6 @@ hemsedal.no	I
 hepforge.org	P
 her.jp	P
 herad.no	I
-hercules-app.com	P
 hercules-dev.com	P
 here	I
 here-for-more.info	P
@@ -5665,6 +5664,7 @@ mysecuritycamera.net	P
 mysecuritycamera.org	P
 myshopblocks.com	P
 myshopify.com	P
+mysoftr.app	P
 myspreadshop.at	P
 myspreadshop.be	P
 myspreadshop.ca	P

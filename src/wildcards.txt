@@ -168,6 +168,7 @@ fk	I
 frusky.de	P
 futurecms.at	P
 gateway.dev	P
+hercules.cloud	P
 host.cloud	P
 hosted.app	P
 hosting.myjino.ru	P
