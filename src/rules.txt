@@ -835,6 +835,7 @@ bielsko.pl	P
 bieszczady.pl	I
 bievat.no	I
 bifuka.hokkaido.jp	I
+bigscoots-staging.com	P
 bihar.in	I
 bihoro.hokkaido.jp	I
 bike	I
@@ -1039,6 +1040,8 @@ bytom.pl	I
 bz	I
 bz.it	I
 bzh	I
+c-om.kr	P
+c-om.us	P
 c.bg	I
 c.cdn77.org	P
 c.se	I
@@ -1912,6 +1915,7 @@ dielddanuorri.no	I
 dienbien.vn	I
 diet	I
 digick.jp	P
+digicompute.dev	P
 digital	I
 direct	I
 direct.quickconnect.cn	P
@@ -2740,6 +2744,7 @@ framer.photos	P
 framer.website	P
 framer.wiki	P
 framercanvas.com	P
+framersandbox.com	P
 frana.no	I
 francecentral-01.azurewebsites.net	P
 francesouth-01.azurewebsites.net	P
@@ -2772,6 +2777,7 @@ friulivenezia-giulia.it	I
 friuliveneziagiulia.it	I
 friulivgiulia.it	I
 frl	I
+frmr.app	P
 frogans	I
 frogn.no	I
 froland.no	I
@@ -3666,6 +3672,7 @@ hs.kr	I
 hsbc	I
 hstgr.cloud	P
 ht	I
+html2site.com	P
 httpbin.org	P
 hu	I
 hu.eu.org	P
@@ -4461,6 +4468,7 @@ keyword-on.net	P
 kfh	I
 kg	I
 kg.kr	I
+kgdrop.com	P
 kh	I
 kh.ua	I
 khakassia.su	P
