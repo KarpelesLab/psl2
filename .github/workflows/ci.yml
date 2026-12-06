@@ -16,17 +16,18 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # 1.86 is the MSRV (driven by the idna/icu dependency tree).
-        rust: [stable, "1.86"]
+        # 1.88 is the MSRV (driven by the idna/icu dependency tree).
+        rust: [stable, "1.88"]
     steps:
       - uses: actions/checkout@v6
       - uses: dtolnay/rust-toolchain@master
         with:
           toolchain: ${{ matrix.rust }}
       - uses: Swatinem/rust-cache@v2
-      # No Cargo.lock is committed, so resolve MSRV-aware: newer icu_* releases
-      # (2.4+) require Rust 1.88, and the fallback picks the newest versions
-      # that still support the toolchain's `rust-version` (a no-op on stable).
+      # No Cargo.lock is committed, so resolve MSRV-aware: if a dependency
+      # release ever needs a newer Rust than the MSRV job's toolchain, the
+      # fallback picks the newest version that still supports it (a no-op on
+      # stable). Guards the MSRV job against upstream bumps.
       - name: Resolve dependencies (MSRV-aware)
         run: cargo generate-lockfile
         env:

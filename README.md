@@ -177,7 +177,7 @@ from the PSL would be worse); use `is_icann()` / `is_private()` on `Domain` or
 
 ## MSRV
 
-Rust **1.86**, set by the `idna` dependency tree (the `icu` crates). The
+Rust **1.88**, set by the `idna` dependency tree (the `icu` crates). The
 allocation-free core (`default-features = false`) builds on much older Rust.
 
 ## License
