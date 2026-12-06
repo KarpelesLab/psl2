@@ -24,6 +24,13 @@ jobs:
         with:
           toolchain: ${{ matrix.rust }}
       - uses: Swatinem/rust-cache@v2
+      # No Cargo.lock is committed, so resolve MSRV-aware: newer icu_* releases
+      # (2.4+) require Rust 1.88, and the fallback picks the newest versions
+      # that still support the toolchain's `rust-version` (a no-op on stable).
+      - name: Resolve dependencies (MSRV-aware)
+        run: cargo generate-lockfile
+        env:
+          CARGO_RESOLVER_INCOMPATIBLE_RUST_VERSIONS: fallback
       - name: Test (all features)
         run: cargo test --all-features --verbose
       - name: Test (no default features — core no_alloc)
