@@ -1089,6 +1089,7 @@ canadacentral-01.azurewebsites.net	P
 canadaeast-01.azurewebsites.net	P
 candypop.jp	P
 canon	I
+cans.page	P
 cantho.vn	I
 canva-apps.cn	P
 canva-apps.com	P
@@ -2128,6 +2129,8 @@ edgekey.net	P
 edgestack.me	P
 edgesuite-staging.net	P
 edgesuite.net	P
+editor-canvas-dev.weweb.app	P
+editor-canvas.weweb.app	P
 editorx.io	P
 edogawa.tokyo.jp	I
 edu	I
@@ -2726,6 +2729,7 @@ forumz.info	P
 fosnes.no	I
 fot.br	I
 fot.ec	I
+foundable.app	P
 foundation	I
 fox	I
 foz.br	I
@@ -5796,6 +5800,7 @@ nanjo.okinawa.jp	I
 nankoku.kochi.jp	I
 nanmoku.gunma.jp	I
 nannestad.no	I
+nanou.page	P
 nanporo.hokkaido.jp	I
 nantan.kyoto.jp	I
 nanto.toyama.jp	I
@@ -6961,6 +6966,7 @@ presse.ml	I
 preview.csb.app	P
 preview.emergentagent.com	P
 preview.site	P
+preview.vekrunapp.com	P
 prg1-zerops.zone	P
 pri.ee	I
 prime	I
@@ -6992,6 +6998,7 @@ prod	I
 prod.enter.pro	P
 prod.page	P
 production.aero	I
+production.weweb.app	P
 productions	I
 prof	I
 prof.ec	I
@@ -8130,6 +8137,7 @@ skr.jp	P
 sky	I
 skydiving.aero	I
 skype	I
+skyscribe.site	P
 sl	I
 slask.pl	I
 slattum.no	I
@@ -8273,6 +8281,7 @@ stackit.zone	P
 stada	I
 stage.nodeart.io	P
 staging.expo.app	P
+staging.weweb.app	P
 staging.wordsmithmcpcontent.com	P
 stalowa-wola.pl	I
 stange.no	I
@@ -8375,6 +8384,7 @@ subsc-pay.net	P
 subscribepage.io	P
 sucks	I
 sud-sardegna.it	I
+suddn.page	P
 sudsardegna.it	I
 sue.fukuoka.jp	I
 suedtirol.it	I

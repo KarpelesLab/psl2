@@ -191,6 +191,7 @@ landing.myjino.ru	P
 lcl.dev	P
 lclstage.dev	P
 linodeobjects.com	P
+litng.ai	P
 localto.net	P
 loop32.app	P
 lutrausercontent.com	P
