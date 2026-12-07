@@ -769,6 +769,7 @@ bauhaus	I
 bayern	I
 bb	I
 bbc	I
+bbroot.com	P
 bbs.tr	I
 bbt	I
 bbva	I
@@ -951,6 +952,7 @@ bosch	I
 bostik	I
 boston	I
 bot	I
+bot.cd	P
 botda.sh	P
 botdash.app	P
 botdash.dev	P
@@ -4754,6 +4756,7 @@ kz	I
 kz.ci	P
 l-o-g-i-n.de	P
 l.bg	I
+l.cd	P
 l.se	I
 la	I
 la-spezia.it	I
@@ -9191,6 +9194,7 @@ vanylven.no	I
 vao.it	I
 vapor.cloud	P
 vaporcloud.io	P
+var.re	P
 vardo.no	I
 varese.it	I
 varggat.no	I
