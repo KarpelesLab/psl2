@@ -208,6 +208,7 @@ agano.niigata.jp	I
 agdenes.no	I
 agematsu.nagano.jp	I
 agency	I
+agent37.app	P
 agental.site	P
 agents.aero	I
 agilevibes.app	P
@@ -1495,6 +1496,7 @@ codepen.app	P
 codepen.dev	P
 codes	I
 codespot.com	P
+codigate.app	P
 coffee	I
 cog.mi.us	I
 col.ng	P
@@ -1757,6 +1759,7 @@ csx.cc	P
 ct.it	I
 ct.us	I
 ctfcloud.net	P
+ctfd.io	P
 cu	I
 cue.ec	I
 cuiaba.br	I
@@ -2784,6 +2787,9 @@ friuliveneziagiulia.it	I
 friulivgiulia.it	I
 frl	I
 frmr.app	P
+frmr.build	P
+frmr.link	P
+frmr.run	P
 frogans	I
 frogn.no	I
 froland.no	I
@@ -2984,6 +2990,7 @@ george	I
 georgia.su	P
 germanynorth-01.azurewebsites.net	P
 germanywestcentral-01.azurewebsites.net	P
+getadri.app	P
 getmyip.com	P
 gets-it.net	P
 gf	I
@@ -3927,6 +3934,7 @@ int.ru	P
 int.tj	I
 int.ve	I
 int.vn	I
+int.yt	P
 international	I
 internet-dns.de	P
 internet.in	I
@@ -4807,6 +4815,7 @@ lamborghini	I
 lamdong.vn	I
 lamer	I
 lanbib.se	I
+lancert.dev	P
 land	I
 land-4-sale.us	P
 landrover	I
@@ -6428,6 +6437,7 @@ on.expo.app	P
 on.staging.expo.app	P
 on.vn	I
 onagawa.miyagi.jp	I
+onamp.dev	P
 oncilla.mythic-beasts.com	P
 ondigitalocean.app	P
 one	I
@@ -8028,6 +8038,7 @@ shiogama.miyagi.jp	I
 shiojiri.nagano.jp	I
 shioya.tochigi.jp	I
 ship.place	P
+shipo.dev	P
 shipstatic.com	P
 shiptoday.app	P
 shiptoday.build	P
@@ -9569,6 +9580,7 @@ wtf	I
 wuoz.gov.pl	I
 wv.us	I
 www.ro	I
+wwxx.uk	P
 wy.us	I
 wz.io	P
 wz.org	P
@@ -10223,4 +10235,5 @@ zt.ua	I
 zuerich	I
 zushi.kanagawa.jp	I
 zw	I
+zz.ac	P
 zzo.kr	P
