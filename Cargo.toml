@@ -1,6 +1,6 @@
 [package]
 name = "psl2"
-version = "0.1.62"
+version = "0.1.63"
 edition = "2021"
 # MSRV is driven by the `idna` dependency tree (icu/idna_adapter require 1.88).
 # The no_std/no_alloc core (default-features = false) works on much older Rust.

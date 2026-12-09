@@ -434,6 +434,7 @@ apps.aos.quanticxusercontent.com	P
 apps.devs.ai	P
 apps.fbsbx.com	P
 apps.lair.io	P
+apps.mistral.run	P
 appspacehosted.com	P
 appspaceusercontent.com	P
 appspot.com	P
@@ -1348,6 +1349,7 @@ cloud-ip.cc	P
 cloud.fedoraproject.org	P
 cloud.goog	P
 cloud.interhostsolutions.be	P
+cloud.mistral.run	P
 cloud.modelence.app	P
 cloud.nospamproxy.com	P
 cloud.run	P
