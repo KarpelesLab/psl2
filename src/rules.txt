@@ -396,6 +396,8 @@ ap-northeast-3.elasticbeanstalk.com	P
 ap-south-1.elasticbeanstalk.com	P
 ap-south-2.elasticbeanstalk.com	P
 ap-southeast-1.elasticbeanstalk.com	P
+ap-southeast-2.convex.cloud	P
+ap-southeast-2.convex.site	P
 ap-southeast-2.elasticbeanstalk.com	P
 ap-southeast-3.elasticbeanstalk.com	P
 ap-southeast-4.elasticbeanstalk.com	P
@@ -408,6 +410,7 @@ ap.it	I
 ap.leg.br	P
 ap.ngrok.io	P
 ap.vn	I
+apac.smithbox.dev	P
 aparecida.br	I
 apartments	I
 api.br	I
@@ -641,6 +644,7 @@ awaji.hyogo.jp	I
 aws	I
 aws-gov.databricksapps.us	P
 aws.databricksapps.com	P
+aws.smithbox.dev	P
 awsapps.com	P
 awsglobalaccelerator.com	P
 ax	I
@@ -658,6 +662,7 @@ azure	I
 azure-api.net	P
 azure-api.us	P
 azure-mobile.net	P
+azure.smithbox.dev	P
 azureedge.net	P
 azurefd.net	P
 azurestaticapps.net	P
@@ -1052,6 +1057,8 @@ c.se	I
 c01.kr	P
 c66.me	P
 ca	I
+ca-central-1.convex.cloud	P
+ca-central-1.convex.site	P
 ca-central-1.elasticbeanstalk.com	P
 ca-west-1.elasticbeanstalk.com	P
 ca.eu.org	P
@@ -2505,6 +2512,7 @@ eu.ngrok.io	P
 eu.org	P
 eu.platform.sh	P
 eu.pythonanywhere.com	P
+eu.smithbox.dev	P
 eu1-plenit.com	P
 eun.eg	I
 eureka.zone	P
@@ -2747,6 +2755,7 @@ fr-par-2.baremetal.scw.cloud	P
 fr.eu.org	P
 fr.it	I
 fra1-de.cloudjiffy.net	P
+frame.awenusercontent.com	P
 frame.claudeusercontent.com	P
 framer.ai	P
 framer.app	P
@@ -3664,6 +3673,7 @@ hosted-by-files.com	P
 hostedpi.com	P
 hosting	I
 hosting-cluster.nl	P
+hosting.agentlab.run	P
 hostney.app	P
 hostney.cloud	P
 hostyhosting.io	P
@@ -5655,6 +5665,7 @@ mydns.jp	P
 mydns.tw	P
 mydns.vc	P
 mydobiss.com	P
+mydoo.page	P
 myds.me	P
 myeffect.net	P
 myfast.host	P
@@ -8171,6 +8182,7 @@ small-web.org	P
 smart	I
 smartlabeling.scw.cloud	P
 smile	I
+smithbox.dev	P
 smola.no	I
 smushcdn.com	P
 sn	I
@@ -8651,6 +8663,7 @@ thd	I
 the.br	I
 theater	I
 theatre	I
+thefusebase.app	P
 theshop.jp	P
 theworkpc.com	P
 thick.jp	P
@@ -9081,6 +9094,7 @@ university	I
 unjarga.no	I
 unnan.shimane.jp	I
 uno	I
+unrent.page	P
 unusualperson.com	P
 unzen.nagasaki.jp	I
 uol	I
@@ -9141,6 +9155,7 @@ user.party.eus	P
 user.srcf.net	P
 user.webaccel.jp	P
 usercontent.jp	P
+usercontent.me	P
 usgovcloudapp.net	P
 usgovtrafficmanager.net	P
 ushiku.ibaraki.jp	I
