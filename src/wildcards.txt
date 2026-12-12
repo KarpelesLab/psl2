@@ -256,6 +256,7 @@ sa-east-1.airflow.amazonaws.com	P
 sa-east-1.cs.amazonlightsail.com	P
 sa-east-1.rds.amazonaws.com	P
 sapporo.jp	I
+sbox.sh	P
 sch.uk	I
 sendai.jp	I
 services.clever-cloud.com	P

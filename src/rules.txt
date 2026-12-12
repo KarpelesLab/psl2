@@ -2513,6 +2513,7 @@ eu.org	P
 eu.platform.sh	P
 eu.pythonanywhere.com	P
 eu.smithbox.dev	P
+eu.vesence.app	P
 eu1-plenit.com	P
 eun.eg	I
 eureka.zone	P
@@ -3502,6 +3503,7 @@ her.jp	P
 herad.no	I
 hercules-dev.com	P
 here	I
+here-apps.io	P
 here-for-more.info	P
 here.now	P
 hermes	I
@@ -4069,6 +4071,7 @@ is-very-sweet.org	P
 is-with-theband.com	P
 is.eu.org	P
 is.gov.pl	I
+is.here.io	P
 is.it	I
 isa-geek.com	P
 isa-geek.net	P
@@ -5086,6 +5089,7 @@ lugansk.ua	I
 lugs.org.uk	P
 luhansk.ua	I
 lukow.pl	I
+lumi.ing	P
 lund.no	I
 lundbeck	I
 lunner.no	I
@@ -5874,6 +5878,7 @@ nec	I
 nedre-eiker.no	I
 needle.run	P
 nemuro.hokkaido.jp	I
+neolo.app	P
 nerdpol.ovh	P
 nerima.tokyo.jp	I
 nes.akershus.no	I
@@ -6447,6 +6452,7 @@ on-web.fr	P
 on.biz.ng	P
 on.ca	I
 on.expo.app	P
+on.spaceapp.dev	P
 on.staging.expo.app	P
 on.vn	I
 onagawa.miyagi.jp	I
@@ -9148,6 +9154,7 @@ us.org	P
 us.platform.sh	P
 us.reclaim.cloud	P
 us.ug	I
+us.vesence.app	P
 us1-plenit.com	P
 usa.oita.jp	I
 user.aseinet.ne.jp	P
@@ -9257,6 +9264,7 @@ verran.no	I
 verse.jp	P
 versicherung	I
 versus.jp	P
+vesence.app	P
 vestby.no	I
 vestnes.no	I
 vestre-slidre.no	I
@@ -9565,6 +9573,7 @@ wme	I
 wmflabs.org	P
 wnext.app	P
 wodzislaw.pl	I
+wolkie.dev	P
 wolomin.pl	I
 woltlab-demo.com	P
 woodside	I
