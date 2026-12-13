@@ -2287,6 +2287,7 @@ education	I
 educator.aero	I
 edugit.io	P
 ee	I
+ee.cd	P
 ee.eu.org	P
 eek.jp	P
 eero-stage.online	P
