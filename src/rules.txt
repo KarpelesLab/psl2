@@ -6288,7 +6288,6 @@ nt.ca	I
 nt.edu.au	I
 nt.no	I
 nt.ro	I
-ntdll.top	P
 ntr.br	I
 ntr.ec	I
 ntt	I
