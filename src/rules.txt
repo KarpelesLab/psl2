@@ -26,7 +26,6 @@
 16-b.it	P
 180r.com	P
 1cooldns.com	P
-1kapp.com	P
 1sol.pk	P
 2-d.jp	P
 2.azurestaticapps.net	P
@@ -422,13 +421,12 @@ app	I
 app-ionos.space	P
 app.amba.host	P
 app.br	I
+app.layerbase.tech	P
 app.os.fedoraproject.org	P
 app.os.stg.fedoraproject.org	P
 app.render.com	P
-appchizi.com	P
 appengine.flow.ch	P
 apple	I
-applinzi.com	P
 applippli.site	P
 apps-1and1.com	P
 apps-1and1.net	P
@@ -895,6 +893,7 @@ bj	I
 bj.cn	I
 bjerkreim.no	I
 bjugn.no	I
+bkk1.xverstorage.com	P
 bl.it	I
 black	I
 blackbaudcdn.net	P
@@ -1500,6 +1499,7 @@ cockpit.fr-par.scw.cloud	P
 cockpit.nl-ams.scw.cloud	P
 cockpit.pl-waw.scw.cloud	P
 cocotte.jp	P
+codara.cloud	P
 codeberg.page	P
 codepen.app	P
 codepen.dev	P
@@ -4580,6 +4580,7 @@ kiyosato.hokkaido.jp	I
 kiyose.tokyo.jp	I
 kiyosu.aichi.jp	I
 kizu.kyoto.jp	I
+kk5.uk	P
 klabu.no	I
 klepp.no	I
 kliv.site	P
@@ -4857,6 +4858,7 @@ law	I
 law.pro	I
 law.za	I
 lawyer	I
+layerbase.tech	P
 laz.it	I
 lazio.it	I
 lb	I
@@ -5261,6 +5263,7 @@ mediocampidano.it	I
 medusajs.app	P
 medusajs.site	P
 meet	I
+meetsurge.page	P
 meguro.tokyo.jp	I
 mein-iserv.de	P
 meinforum.net	P
@@ -5431,7 +5434,6 @@ minokamo.gifu.jp	I
 minowa.nagano.jp	I
 mint	I
 mints.ne.jp	P
-mircloud.ru	P
 miren.app	P
 miren.systems	P
 misaki.okayama.jp	I
@@ -6038,7 +6040,6 @@ netflix	I
 netgamers.jp	P
 netlib.re	P
 netlify.app	P
-nett.to	P
 network	I
 neustar	I
 new	I
@@ -6456,6 +6457,7 @@ on.spaceapp.dev	P
 on.staging.expo.app	P
 on.vn	I
 onagawa.miyagi.jp	I
+onakuru.app	P
 onamp.dev	P
 oncilla.mythic-beasts.com	P
 ondigitalocean.app	P
@@ -8130,7 +8132,6 @@ simplesite.com.br	P
 simplesite.gr	P
 simplesite.pl	P
 sina	I
-sinaapp.com	P
 singles	I
 siracusa.it	I
 sirdal.no	I
@@ -8333,6 +8334,7 @@ static.hf.space	P
 static.observableusercontent.com	P
 statichost.page	P
 staticrun.app	P
+statikcms.app	P
 stavanger.no	I
 stavern.no	I
 stc	I
@@ -8982,6 +8984,7 @@ tui	I
 tul.ec	I
 tula.su	P
 tuleap-partners.com	P
+tun.unrent.page	P
 tunes	I
 tunk.org	P
 tunnelmole.net	P
@@ -9330,7 +9333,6 @@ vinnica.ua	I
 vinnytsia.ua	I
 vip	I
 vip.jelastic.cloud	P
-vipsinaapp.com	P
 virgin	I
 virtual-user.de	P
 virtualserver.io	P
@@ -9393,7 +9395,6 @@ wa.edu.au	I
 wa.gov.au	I
 wa.us	I
 wada.nagano.jp	I
-wafflecell.com	P
 wajiki.tokushima.jp	I
 wajima.ishikawa.jp	I
 wakasa.fukui.jp	I
@@ -9557,6 +9558,7 @@ wirechunk.site	P
 wiredbladehosting.com	P
 witd.gov.pl	I
 with.playit.plus	P
+withamp.app	P
 withgoogle.com	P
 withyoutube.com	P
 wiw.gov.pl	I
